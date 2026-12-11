@@ -1,5 +1,7 @@
 # Labyrinth of Galleria: The Moon Society — PS Vita English Script Port
 
+**IMPORTANT: Use only the original Japanese base game, without any official game updates installed. Do not use files from an update folder or combine this translation with official game updates.**
+
 An unofficial adaptation of the Nintendo Switch English localization for the Japanese PS Vita release, **PCSG01246**, retaining Vita's controls and gameplay rules. Presented by **Gyasuke**.
 
 **AI-assisted project:** AI assists with technical adaptation, text-layout review, ROM hacking, and tool development. The English script and localized artwork originate from the official localization, not a new AI translation. Community testing and feedback help identify and correct errors.
@@ -43,7 +45,7 @@ V71 includes all earlier story, interface, texture, font and description fixes. 
 
 ## Downloads
 
-- [V71 patcher] — approximately 10.6 MB, compressed ZIP.
+- [V71 patcher](GALLERIA_V71_SILENT_CONTINUATIONS.zip) — approximately 10.6 MB, compressed ZIP.
 
 The download contains the HTML patcher, patch data and installation instructions. No complete game archive, executable or original game texture is included. You provide your own original files.
 
