@@ -6,6 +6,8 @@ An unofficial adaptation of the Nintendo Switch English localization for the Jap
 
 **AI-assisted project:** AI assists with technical adaptation, text-layout review, ROM hacking, and tool development. The English script and localized artwork originate from the official localization, not a new AI translation. Community testing and feedback help identify and correct errors.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** V71  
 **Release:** Public script port; silent continuation pages for voiced dialogue  
 **Supported edition:** Japanese PS Vita base game — **PCSG01246**  
