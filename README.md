@@ -1,5 +1,7 @@
 # Labyrinth of Galleria: The Moon Society — PS Vita English Script Port
 
+[Download V71](GALLERIA_V71_SILENT_CONTINUATIONS.zip) · [All project updates](https://github.com/gabalva98-hub/My-projects-status)
+
 **IMPORTANT: Use only the original Japanese base game, without any official game updates installed. Do not use files from an update folder or combine this translation with official game updates.**
 
 An unofficial adaptation of the Nintendo Switch English localization for the Japanese PS Vita release, **PCSG01246**, retaining Vita's controls and gameplay rules. Presented by **Gyasuke**.
